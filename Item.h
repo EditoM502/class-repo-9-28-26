@@ -15,4 +15,3 @@ class Item {
 };
 
 #endif
-
